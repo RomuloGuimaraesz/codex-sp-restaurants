@@ -46,6 +46,14 @@ decisions.
 - If a task is waiting for user action or an external connection, it is pending,
   not failed. Leave its status unchanged and ask only for the needed unblocker.
 - The board currently has `Todo`, `In Progress`, `Done`, and `Failed` statuses.
+- For every repository change tracked by a project card, open a pull request
+  as a reviewable proposal. Keep the PR linked to its card, use a focused
+  branch targeting `main`, and do not merge without the project owner's
+  explicit instruction.
+- Pull request descriptions must identify Codex as the AI coding agent that
+  implemented the change and Romulo Guimarães as project owner and supervising
+  reviewer. The GitHub submitter remains the authenticated account; do not
+  misrepresent account authorship.
 
 ## Figma handoff
 
@@ -70,6 +78,8 @@ decisions.
 
 ## Repository state
 
-- The local repository is on `main` and follows the commit policy above.
-- The GitHub repository exists, but the local checkout has no `origin` remote
-  configured; local commits have not been pushed to GitHub.
+- Local commits follow the commit policy above.
+- The GitHub repository has an initialized `main` branch containing the
+  existing project baseline. The local checkout has the canonical `origin`,
+  but direct Git push authentication is unavailable. The authenticated GitHub
+  connector can publish branch commits and create pull requests instead.

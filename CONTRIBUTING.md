@@ -73,11 +73,19 @@ To lint messages manually, run `python3 scripts/lint-commit-messages.py --range 
 3. Make each commit atomic and follow the message convention above.
 4. Add or update automated checks when new application behavior is introduced.
 5. Include or update documentation when setup or behavior changes.
+6. Work on a focused branch and target `main`; do not develop task changes
+   directly on `main`.
+7. Link the matching card on the `codex-sp-restaurants` GitHub Project board.
+8. Identify the collaboration in the PR body: Codex (AI coding agent) made the
+   implementation, and Romulo Guimarães is the project owner and supervising
+   reviewer. The GitHub account identity remains the account that submits the
+   PR.
 
 ## Pull requests
 
-Use the pull request template. Keep commits understandable and prefer imperative
-subjects (for example, `Add restaurant search endpoint`).
+Use the pull request template and a Conventional Commit title. Open the PR when
+the branch is ready for review, update its linked project card, and leave merge
+approval to the project owner.
 
 ## Issues
 
