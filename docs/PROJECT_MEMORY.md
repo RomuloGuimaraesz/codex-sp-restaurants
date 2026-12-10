@@ -1,0 +1,68 @@
+# Project memory
+
+This file records decisions explicitly made for this project so future work can
+continue without guessing or re-asking settled questions. Update it when the
+user makes a new project decision; do not treat suggestions or assumptions as
+decisions.
+
+## Product
+
+- Canonical repository: [RomuloGuimaraesz/codex-sp-restaurants](https://github.com/RomuloGuimaraesz/codex-sp-restaurants).
+- Product: a high-quality landing page that accompanies a course about
+  restaurants in São Paulo.
+- The landing page is not a React project. Keep it framework-free unless the
+  user explicitly changes this decision.
+
+## Architecture and quality
+
+- Use Vite with semantic HTML, CSS, and vanilla JavaScript.
+- Node.js follows the 22.x line in `.nvmrc`; npm dependencies are recorded in
+  `package-lock.json`.
+- Validate HTML with html-validate, lint CSS with Stylelint, check formatting
+  with Prettier, and build with Vite through `npm run check` and GitHub Actions.
+- Configure application tests, linting, and formatting for the chosen stack;
+  keep CI checks read-only (formatting runs in check mode).
+- The initial repository contract check lives in `scripts/test-repository.sh`
+  and runs in GitHub Actions.
+
+## Engineering workflow
+
+- Apply TDD to new behavior: establish a failing check, implement the smallest
+  change that passes it, then keep the check in the repository.
+- Keep commits atomic: one focused, reviewable change per commit.
+- Use Conventional Commits 1.0.0 with this repository's approved types, scope,
+  header, body, footer, and breaking-change rules in `CONTRIBUTING.md`.
+- The local `commit-msg` hook and GitHub Actions lint commit messages.
+
+## GitHub planning
+
+- Use the repository-linked GitHub Project named exactly `codex-sp-restaurants`.
+- The board is currently private and linked from the repository's Projects tab.
+- Do not infer the destination from similarly named or unrelated personal
+  boards. The earlier `React TDD` board was not the landing-page project.
+- Reuse an existing task card. Keep its current status during routine work; move
+  it to `Done` on completion or `Failed` on terminal failure, with a concise
+  outcome or failure reason. Do not add repetitive progress comments.
+- If a task is waiting for user action or an external connection, it is pending,
+  not failed. Leave its status unchanged and ask only for the needed unblocker.
+- The board currently has `Todo`, `In Progress`, `Done`, and `Failed` statuses.
+
+## Figma handoff
+
+- Figma MCP is the next design workflow step for the landing page.
+- Connect Figma MCP, confirm access to the intended design file, identify the
+  relevant frames, breakpoints, design tokens, components, and assets, then map
+  those choices to the existing Vite/HTML/CSS implementation.
+- Do not begin final design-led page implementation until the source design is
+  identified. No Figma file has been selected yet.
+- The Figma MCP connection is active and the account connection was verified.
+- The `Set up Figma MCP for the landing page` card was marked `Done` after
+  connection verification.
+- No project-specific Figma file has been selected. Ask for the approved Figma
+  file or frame URL before reading design details or implementing the page.
+
+## Repository state
+
+- The local repository is on `main` and follows the commit policy above.
+- The GitHub repository exists, but the local checkout has no `origin` remote
+  configured; local commits have not been pushed to GitHub.

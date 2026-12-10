@@ -1,0 +1,83 @@
+:root {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #202a25;
+  background: #f5f2eb;
+  font-synthesis: none;
+  text-rendering: optimizelegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-ink: #202a25;
+  --color-muted: #53615a;
+  --color-accent: #a4482f;
+  --color-paper: #f5f2eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 20rem;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 1;
+  padding: 0.75rem 1rem;
+  transform: translateY(-200%);
+  color: var(--color-paper);
+  background: var(--color-ink);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.landing {
+  display: grid;
+  min-height: 100vh;
+  place-content: center;
+  padding: clamp(2rem, 8vw, 8rem);
+  text-align: center;
+}
+
+.eyebrow,
+.status {
+  font-family: Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  margin: 0 0 1.5rem;
+  color: var(--color-accent);
+}
+
+h1 {
+  max-width: 12ch;
+  margin: 0 auto;
+  font-size: clamp(3rem, 9vw, 7rem);
+  font-weight: 400;
+  letter-spacing: -0.06em;
+  line-height: 0.98;
+}
+
+.intro {
+  max-width: 32rem;
+  margin: 1.5rem auto 0;
+  color: var(--color-muted);
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+  line-height: 1.5;
+}
+
+.status {
+  margin: 3rem 0 0;
+  color: var(--color-muted);
+}

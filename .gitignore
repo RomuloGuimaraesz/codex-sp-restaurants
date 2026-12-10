@@ -1,0 +1,16 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Node.js dependencies
+node_modules/
+
+# Common generated output (keep stack-specific rules with the stack setup)
+coverage/
+dist/
+build/
+tmp/
+temp/
