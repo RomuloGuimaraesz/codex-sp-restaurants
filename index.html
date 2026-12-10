@@ -12,12 +12,46 @@
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <main class="landing" id="main-content">
+
+    <!--
+      Site identity and the page introduction give visitors and search engines
+      a clear description of the course companion before the restaurant guide.
+    -->
+    <header class="landing">
       <p class="eyebrow">Course companion</p>
       <h1>São Paulo Restaurants</h1>
       <p class="intro">A field guide to the city, one table at a time.</p>
-      <p class="status">More coming soon</p>
+    </header>
+
+    <!--
+      The main landmark contains the restaurant guide, grouped in the rating
+      order established by the selected Figma frame.
+    -->
+    <main id="main-content">
+      <!-- Three-star restaurant entries belong in this section. -->
+      <section aria-labelledby="three-star-heading" class="restaurant-section">
+        <h2 id="three-star-heading">Three-star restaurants</h2>
+      </section>
+
+      <!-- Two-star restaurant entries belong in this section. -->
+      <section aria-labelledby="two-star-heading" class="restaurant-section">
+        <h2 id="two-star-heading">Two-star restaurants</h2>
+      </section>
+
+      <!--
+        The design groups one-star entries in a horizontal carousel. Keep the
+        region identified here; interaction will be added with its content.
+      -->
+      <section aria-labelledby="one-star-heading" class="restaurant-section">
+        <h2 id="one-star-heading">One-star restaurants</h2>
+      </section>
     </main>
+
+    <!-- Site-wide closing content and current availability status. -->
+    <footer class="site-footer">
+      <p class="status">More coming soon</p>
+    </footer>
+
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
