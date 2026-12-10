@@ -53,13 +53,20 @@ decisions.
 - Connect Figma MCP, confirm access to the intended design file, identify the
   relevant frames, breakpoints, design tokens, components, and assets, then map
   those choices to the existing Vite/HTML/CSS implementation.
-- Do not begin final design-led page implementation until the source design is
-  identified. No Figma file has been selected yet.
+- The approved Figma file is
+  [Untitled](https://www.figma.com/design/YYi7erNfKFEGI7jPCSJuXR/Untitled?node-id=8564-4),
+  with landing-page frame `8564:4` selected for implementation.
 - The Figma MCP connection is active and the account connection was verified.
 - The `Set up Figma MCP for the landing page` card was marked `Done` after
   connection verification.
-- No project-specific Figma file has been selected. Ask for the approved Figma
-  file or frame URL before reading design details or implementing the page.
+- The selected frame establishes this order: page introduction, three-star
+  restaurants, two-star restaurants, one-star restaurants, and footer. It
+  contains empty layout regions; restaurant copy, imagery, and carousel
+  behavior remain to be specified in later steps.
+- Start implementation by establishing semantic HTML landmarks and section
+  headings. Avoid generic `div` wrappers and add concise source comments that
+  explain meaningful page regions. Comments support maintainers; indexation
+  relies on useful page content and metadata.
 
 ## Repository state
 
