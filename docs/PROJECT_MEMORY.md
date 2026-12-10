@@ -83,3 +83,8 @@ decisions.
   existing project baseline. The local checkout has the canonical `origin`,
   but direct Git push authentication is unavailable. The authenticated GitHub
   connector can publish branch commits and create pull requests instead.
+- The semantic structure PR (#5) and the attributed PR workflow PR (#6) are
+  merged into `main`.
+- Keep `docs/PROJECT_MILESTONES.md` as an ignored local storytelling record.
+  At each meaningful milestone, add a dated entry after completing its card
+  and PR work, then stop for the project owner's next direction.
