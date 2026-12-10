@@ -14,3 +14,6 @@ dist/
 build/
 tmp/
 temp/
+
+# Local storytelling notes for interviews, recruiters, and clients.
+docs/PROJECT_MILESTONES.md
