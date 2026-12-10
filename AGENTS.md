@@ -35,6 +35,26 @@ the canonical repository and board.
   failure. Leave its status unchanged and ask for the specific unblocker.
 - Use the same workflow for project tasks in the GitHub Project `codex-sp-restaurants`.
 
+## Pull requests and attribution
+
+- For every repository change tracked by a project card, create a pull request
+  in `RomuloGuimaraesz/codex-sp-restaurants` in addition to updating the card.
+- Work on a focused branch and target `main`. Keep changes atomic and use
+  Conventional Commit messages for commits and pull request titles.
+- Use `.github/PULL_REQUEST_TEMPLATE.md` and link the matching project card in
+  the pull request description.
+- Identify the collaboration clearly in the pull request body: Codex (AI
+  coding agent) implemented the change; Romulo Guimarães is the project owner
+  and supervising reviewer. Do not imply that Codex owns or authenticated as
+  the GitHub account that opens the pull request.
+- Create the PR when the branch is ready for review. Update the matching card
+  according to the task workflow after the PR exists; do not merge without an
+  explicit user instruction.
+- If direct Git push cannot publish the branch, use the authenticated GitHub
+  connector to publish the branch commit and open the PR. If both paths are
+  blocked, keep the card pending and report the concrete blocker rather than
+  claiming a PR was created.
+
 ## Local workflow
 
 Use the setup and quality-check commands documented in `README.md`.

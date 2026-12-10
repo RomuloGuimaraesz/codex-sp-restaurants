@@ -46,6 +46,14 @@ decisions.
 - If a task is waiting for user action or an external connection, it is pending,
   not failed. Leave its status unchanged and ask only for the needed unblocker.
 - The board currently has `Todo`, `In Progress`, `Done`, and `Failed` statuses.
+- For every repository change tracked by a project card, open a pull request
+  as a reviewable proposal. Keep the PR linked to its card, use a focused
+  branch targeting `main`, and do not merge without the project owner's
+  explicit instruction.
+- Pull request descriptions must identify Codex as the AI coding agent that
+  implemented the change and Romulo Guimarães as project owner and supervising
+  reviewer. The GitHub submitter remains the authenticated account; do not
+  misrepresent account authorship.
 
 ## Figma handoff
 
@@ -53,16 +61,25 @@ decisions.
 - Connect Figma MCP, confirm access to the intended design file, identify the
   relevant frames, breakpoints, design tokens, components, and assets, then map
   those choices to the existing Vite/HTML/CSS implementation.
-- Do not begin final design-led page implementation until the source design is
-  identified. No Figma file has been selected yet.
+- The approved Figma file is
+  [Untitled](https://www.figma.com/design/YYi7erNfKFEGI7jPCSJuXR/Untitled?node-id=8564-4),
+  with landing-page frame `8564:4` selected for implementation.
 - The Figma MCP connection is active and the account connection was verified.
 - The `Set up Figma MCP for the landing page` card was marked `Done` after
   connection verification.
-- No project-specific Figma file has been selected. Ask for the approved Figma
-  file or frame URL before reading design details or implementing the page.
+- The selected frame establishes this order: page introduction, three-star
+  restaurants, two-star restaurants, one-star restaurants, and footer. It
+  contains empty layout regions; restaurant copy, imagery, and carousel
+  behavior remain to be specified in later steps.
+- Start implementation by establishing semantic HTML landmarks and section
+  headings. Avoid generic `div` wrappers and add concise source comments that
+  explain meaningful page regions. Comments support maintainers; indexation
+  relies on useful page content and metadata.
 
 ## Repository state
 
-- The local repository is on `main` and follows the commit policy above.
-- The GitHub repository exists, but the local checkout has no `origin` remote
-  configured; local commits have not been pushed to GitHub.
+- Local commits follow the commit policy above.
+- The GitHub repository has an initialized `main` branch containing the
+  existing project baseline. The local checkout has the canonical `origin`,
+  but direct Git push authentication is unavailable. The authenticated GitHub
+  connector can publish branch commits and create pull requests instead.
