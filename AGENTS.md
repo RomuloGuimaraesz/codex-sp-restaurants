@@ -58,3 +58,16 @@ the canonical repository and board.
 ## Local workflow
 
 Use the setup and quality-check commands documented in `README.md`.
+
+## Milestone storytelling
+
+- Keep the local narrative at `docs/PROJECT_MILESTONES.md`. It is a private,
+  ignored working document for telling the project's story to interviewers,
+  recruiters, and clients; never stage, commit, or publish it.
+- When a meaningful project milestone is reached, finish its card and PR work,
+  append a dated entry describing the goal, decisions, implementation,
+  evidence, lessons, and the user's supervision role, then stop. Do not begin
+  the next milestone in the same turn; wait for the project owner's direction.
+- Keep entries factual. Distinguish completed work from decisions, deferred
+  work, and unverified outcomes. Link public cards and PRs where useful, but do
+  not copy private credentials or secrets into the narrative.
