@@ -1,0 +1,97 @@
+{
+  "source": "https://guide.michelin.com/en/br/sao-paulo-region/sao-paulo/restaurants",
+  "scrapedAt": "2026-12-10T03:45:13Z",
+  "scope": "first-page",
+  "restaurants": [
+    {
+      "name": "Evvai",
+      "stars": 3,
+      "location": "São Paulo, Brazil",
+      "price": "$$$$",
+      "cuisine": "Modern Cuisine",
+      "url": "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/evvai",
+      "image": "https://prod-pics.guide.michelin.com/api/public/content/d3b7982c55cc42ad90eac9b21ea940ae.jpeg?w=1000&format=webp"
+    },
+    {
+      "name": "D.O.M.",
+      "stars": 2,
+      "location": "São Paulo, Brazil",
+      "price": "$$$$",
+      "cuisine": "Creative",
+      "url": "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/d-o-m",
+      "image": "https://prod-pics.guide.michelin.com/api/public/content/022b14d1d0b1474c8ffb314ea1ec074d.jpeg?w=1000&format=webp"
+    },
+    {
+      "name": "KANOE",
+      "stars": 1,
+      "location": "São Paulo, Brazil",
+      "price": "$$$$",
+      "cuisine": "Japanese",
+      "url": "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/kanoe",
+      "image": "https://prod-pics.guide.michelin.com/api/public/content/20d6425b78534caf9bd6ea7793ccf6f9.jpeg?w=1000&format=webp"
+    },
+    {
+      "name": "Kuro",
+      "stars": 1,
+      "location": "São Paulo, Brazil",
+      "price": "$$$",
+      "cuisine": "Japanese",
+      "url": "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/kuro",
+      "image": "https://prod-pics.guide.michelin.com/api/public/content/fd76d1657c9645a49f644942196085a2.jpeg?w=1000&format=webp"
+    },
+    {
+      "name": "Picchi",
+      "stars": 1,
+      "location": "São Paulo, Brazil",
+      "price": "$$$$",
+      "cuisine": "Italian",
+      "url": "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/picchi",
+      "image": "https://prod-pics.guide.michelin.com/api/public/content/08f58eb7580a48189309efc4951f2f96.jpg?w=1000&format=webp"
+    },
+    {
+      "name": "Murakami",
+      "stars": 1,
+      "location": "São Paulo, Brazil",
+      "price": "$$$$",
+      "cuisine": "Japanese Contemporary",
+      "url": "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/murakami",
+      "image": "https://prod-pics.guide.michelin.com/api/public/content/d1e58ef3667040dfae7b2e2cb56f162e.jpeg?w=1000&format=webp"
+    },
+    {
+      "name": "Maní",
+      "stars": 1,
+      "location": "São Paulo, Brazil",
+      "price": "$$$",
+      "cuisine": "Creative",
+      "url": "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/mani",
+      "image": "https://prod-pics.guide.michelin.com/api/public/content/53c079fe080f420fbe57775bbbc84986.jpg?w=1000&format=webp"
+    },
+    {
+      "name": "Kan Suke",
+      "stars": 1,
+      "location": "São Paulo, Brazil",
+      "price": "$$$",
+      "cuisine": "Japanese",
+      "url": "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/kan-suke",
+      "image": "https://prod-pics.guide.michelin.com/api/public/content/f3bd334c0a5b495a95ac75e6de7ef612.jpeg?w=1000&format=webp"
+    },
+    {
+      "name": "Jun Sakamoto",
+      "stars": 1,
+      "location": "São Paulo, Brazil",
+      "price": "$$$$",
+      "cuisine": "Japanese",
+      "url": "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/jun-sakamoto",
+      "image": "https://prod-pics.guide.michelin.com/api/public/content/0c639a6664f1427a9ba19954899a8ea1.jpeg?w=1000&format=webp"
+    },
+    {
+      "name": "Fame Osteria",
+      "stars": 1,
+      "location": "São Paulo, Brazil",
+      "price": "$$$$",
+      "cuisine": "Italian Contemporary",
+      "url": "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/fame-osteria",
+      "image": "https://prod-pics.guide.michelin.com/api/public/content/5b55c9e7b7434c50b1d95c5d589acb48.jpeg?w=1000&format=webp"
+    }
+  ]
+}

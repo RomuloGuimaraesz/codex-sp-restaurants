@@ -77,6 +77,118 @@ h1 {
   line-height: 1.5;
 }
 
+.restaurant-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.5rem;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 5rem) clamp(1rem, 5vw, 4rem);
+}
+
+restaurant-carousel {
+  display: block;
+  min-width: 0;
+  margin-block-start: 1.5rem;
+}
+
+.restaurant-section h2 {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 400;
+}
+
+.restaurant-section > restaurant-carousel {
+  grid-column: 1 / -1;
+}
+
+.restaurant-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.5rem;
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.restaurant-carousel-slide {
+  min-width: min(80vw, 18rem);
+  scroll-snap-align: start;
+}
+
+.restaurant-card {
+  min-width: 0;
+}
+
+.restaurant-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #e4dfd5;
+}
+
+.restaurant-card h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.restaurant-card a {
+  color: inherit;
+}
+
+.restaurant-card p {
+  margin: 0;
+  color: var(--color-muted);
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.restaurant-carousel-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.restaurant-carousel-button {
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--color-ink);
+  border-radius: 999px;
+  color: var(--color-ink);
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.restaurant-carousel-track {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  padding: 0.25rem 0.25rem 1rem;
+  margin: 0;
+  list-style: none;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+
+.restaurant-carousel-button:focus-visible,
+.restaurant-carousel-track:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+@media (width >= 48rem) {
+  .restaurant-carousel-slide {
+    min-width: min(36vw, 22rem);
+  }
+}
+
 .status {
   margin: 3rem 0 0;
   color: var(--color-muted);
